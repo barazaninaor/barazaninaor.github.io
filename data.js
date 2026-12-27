@@ -57,6 +57,9 @@ const PROJECTS = [
       { name: 'Calculators', url: '/investment-calculators/',
         en: 'Quick portfolio calculations: value, yield, and how money is split between channels.',
         he: 'חישובים מהירים לתיק השקעות: שווי, תשואה וחלוקת הכסף בין אפיקים.' },
+      { name: 'Report Export', url: '/report-export/',
+        en: 'Exports Power BI reports for many months at once and saves them to a folder. A demo is available without a code.',
+        he: 'ייצוא דוחות מ-Power BI לכמה חודשים בבת אחת ושמירתם לתיקייה. אפשר לנסות הדגמה בלי קוד.' },
     ],
   },
 ];
