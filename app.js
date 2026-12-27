@@ -1,6 +1,6 @@
 const TEXT = {
-  en: { name: 'Naor Barazani', projects: 'Projects', courses: 'Courses', login: 'Login required' },
-  he: { name: 'נאור ברזני', projects: 'פרויקטים', courses: 'קורסים', login: 'נדרשת התחברות' },
+  en: { name: 'Naor Barazani', tagline: 'AI Full Stack Developer', home: 'Home', projects: 'Projects', courses: 'Courses', login: 'Login required' },
+  he: { name: 'נאור ברזני', tagline: 'AI Full Stack Developer', home: 'דף הבית', projects: 'פרויקטים', courses: 'קורסים', login: 'נדרשת התחברות' },
 };
 
 function el(tag, text) {
@@ -14,10 +14,11 @@ function show(lang) {
   const page = document.body.dataset.page;
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
-  document.title = `${text[page]} | ${text.name}`;
+  document.title = page === 'home' ? text.name : `${text[page]} | ${text.name}`;
   document.querySelectorAll('[data-text]').forEach((e) => { e.textContent = text[e.dataset.text]; });
   document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === lang));
 
+  if (page === 'home') return;
   document.getElementById('content').replaceChildren(...(page === 'courses' ? COURSES : PROJECTS).map((s) => {
     const section = el('section');
     if (s.title) section.append(el('h2', s.title[lang]));

@@ -2,14 +2,6 @@
 // login: true shows a note that the site needs an account.
 const PROJECTS = [
   {
-    title: { en: 'Personal', he: 'אישי' },
-    items: [
-      { name: 'Online CV', url: '/online-cv/',
-        en: 'My CV and cover letter as a website, in Hebrew and English.',
-        he: 'קורות החיים והמכתב המקדים שלי כאתר, בעברית ובאנגלית.' },
-    ],
-  },
-  {
     title: { en: 'Education', he: 'לימודים' },
     items: [
       { name: 'AI Operations', url: '/ai_operations/',
@@ -60,6 +52,14 @@ const PROJECTS = [
       { name: 'Report Export', url: '/report-export/',
         en: 'Exports Power BI reports for many months at once and saves them to a folder. A demo is available without a code.',
         he: 'ייצוא דוחות מ-Power BI לכמה חודשים בבת אחת ושמירתם לתיקייה. אפשר לנסות הדגמה בלי קוד.' },
+    ],
+  },
+  {
+    title: { en: 'Personal', he: 'אישי' },
+    items: [
+      { name: 'Online CV', url: '/online-cv/',
+        en: 'My CV and cover letter as a website, in Hebrew and English.',
+        he: 'קורות החיים והמכתב המקדים שלי כאתר, בעברית ובאנגלית.' },
     ],
   },
 ];

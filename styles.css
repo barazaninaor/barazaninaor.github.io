@@ -22,3 +22,17 @@ section a h2, h3 { margin: 0; font-size: 1.2rem; line-height: 1.35; }
 section p { margin: 8px 0 0; color: #c3cbd9; }
 small { display: block; margin-top: 12px; color: #a8b3c7; font-size: .875rem; }
 :focus-visible { outline: 3px solid #7fabff; outline-offset: 3px; }
+
+/* Home page, in the same layout as the online CV */
+html:has([data-page=home]) { background: #000; scrollbar-gutter: auto; }
+[data-page=home] { min-height: 100vh; background: radial-gradient(circle at center, #0a1128 0%, #000 100%); text-align: center; }
+[data-page=home] header { background: none; border: 0; }
+[data-page=home] .lang { margin: auto; }
+[data-page=home] main { padding-top: 7vh; }
+[data-page=home] img { border: 4px solid #0055ff; border-radius: 50%; box-shadow: 0 0 40px rgba(0, 85, 255, .6); object-fit: cover; }
+[data-page=home] h1 { margin: 24px 0 8px; font-size: clamp(3rem, 10vw, 5rem); font-weight: 900; }
+[data-page=home] p { margin: 0; color: #a8b3c7; font-size: 1.3rem; }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 40px; }
+.buttons a { min-width: 180px; padding: 14px 40px; border: 2px solid #fff; border-radius: 60px; background: #fff; color: #000; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+.buttons a + a { border-color: #3b4a68; background: none; color: #fff; }
+.buttons a:hover { box-shadow: 0 8px 28px rgba(0, 85, 255, .5); }
