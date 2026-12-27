@@ -2,6 +2,26 @@
 // login: true shows a note that the site needs an account.
 const PROJECTS = [
   {
+    title: { en: 'Investments', he: 'השקעות' },
+    items: [
+      { name: 'DividenDream', url: 'https://dividendream.com',
+        en: 'The home of my dividend investing course, with articles and a portfolio.',
+        he: 'אתר הבית של קורס הדיבידנדים שלי, עם מאמרים ותיק השקעות.' },
+      { name: 'MomentuMatrix', url: '/momentumatrix/',
+        en: 'An algorithmic trading bot connected to Interactive Brokers, with its results compared to the market.',
+        he: 'רובוט מסחר אלגוריתמי שמחובר ל-Interactive Brokers, עם השוואת התוצאות לשוק.' },
+      { name: 'Proofit', url: '/proofit/', login: true,
+        en: 'Swing trading research: a daily market scan, a stock screener, watchlists and trade plans.',
+        he: 'מחקר למסחר סווינג: סריקת שוק יומית, סינון מניות, רשימות מעקב ותוכניות מסחר.' },
+      { name: 'Analystick', url: '/analystick/', login: true,
+        en: 'Type a stock symbol and get a full analysis, with a lesson behind every section.',
+        he: 'מקלידים סימול של מניה ומקבלים ניתוח מלא, עם שיעור שמסביר כל חלק.' },
+      { name: 'Nalpha', url: '/nalpha/', login: true,
+        en: 'A desk for options trading, next to an automated system that trades with virtual money.',
+        he: 'סביבת עבודה למסחר באופציות, לצד מערכת אוטומטית שסוחרת בכסף וירטואלי.' },
+    ],
+  },
+  {
     title: { en: 'Education', he: 'לימודים' },
     items: [
       { name: 'AI Operations', url: '/ai_operations/',
@@ -21,26 +41,6 @@ const PROJECTS = [
       { name: 'WeighTrack', url: '/weightrack/',
         en: 'A simple personal weight tracker.',
         he: 'מעקב פשוט אחר המשקל האישי.' },
-    ],
-  },
-  {
-    title: { en: 'Investments', he: 'השקעות' },
-    items: [
-      { name: 'DividenDream', url: 'https://dividendream.com',
-        en: 'The home of my dividend investing course, with articles and a portfolio.',
-        he: 'אתר הבית של קורס הדיבידנדים שלי, עם מאמרים ותיק השקעות.' },
-      { name: 'MomentuMatrix', url: '/momentumatrix/',
-        en: 'An algorithmic trading bot connected to Interactive Brokers, with its results compared to the market.',
-        he: 'רובוט מסחר אלגוריתמי שמחובר ל-Interactive Brokers, עם השוואת התוצאות לשוק.' },
-      { name: 'Proofit', url: '/proofit/', login: true,
-        en: 'Swing trading research: a daily market scan, a stock screener, watchlists and trade plans.',
-        he: 'מחקר למסחר סווינג: סריקת שוק יומית, סינון מניות, רשימות מעקב ותוכניות מסחר.' },
-      { name: 'Analystick', url: '/analystick/', login: true,
-        en: 'Type a stock symbol and get a full analysis, with a lesson behind every section.',
-        he: 'מקלידים סימול של מניה ומקבלים ניתוח מלא, עם שיעור שמסביר כל חלק.' },
-      { name: 'Nalpha', url: '/nalpha/', login: true,
-        en: 'A desk for options trading, next to an automated system that trades with virtual money.',
-        he: 'סביבת עבודה למסחר באופציות, לצד מערכת אוטומטית שסוחרת בכסף וירטואלי.' },
     ],
   },
   {
