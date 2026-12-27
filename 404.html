@@ -7,7 +7,8 @@
 // The CV used to live at this address. Send its old links to the new one.
 const path = decodeURI(location.pathname).replace(/\/$/, '');
 const moved = ['/cv', '/cover-letter', '/Naor_Barazani_CV.pdf', '/נאור_ברזני_CV.pdf'];
-location.replace(moved.includes(path) ? '/online-cv' + path : '/');
+if (path === '/skillab') location.replace('/learn_c/');
+else location.replace(moved.includes(path) ? '/online-cv' + path : '/');
 </script>
 </head>
 <body><a href="/">Naor Barazani</a></body>

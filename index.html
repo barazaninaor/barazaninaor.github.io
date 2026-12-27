@@ -2,32 +2,29 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Naor Barazani | Projects</title>
+<title>Projects | Naor Barazani</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Projects by Naor Barazani, AI Full Stack Developer">
+<meta name="description" content="Projects by Naor Barazani">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
+<body data-page="projects">
 <header>
+  <a class="name" href="/" data-text="name">Naor Barazani</a>
+  <nav>
+    <a href="/" aria-current="page" data-text="projects">Projects</a>
+    <a href="/courses/" data-text="courses">Courses</a>
+  </nav>
   <div class="lang">
     <button type="button" data-lang="he">עברית</button>
     <button type="button" data-lang="en">English</button>
   </div>
-  <img src="/images/naor.jpg" alt="Naor Barazani" width="150" height="150">
-  <h1 id="name">Naor Barazani</h1>
-  <p id="tagline">AI Full Stack Developer</p>
-  <nav>
-    <a class="main" href="/online-cv/" id="cv">Online CV</a>
-    <a href="https://github.com/barazaninaor">GitHub</a>
-    <a href="https://www.linkedin.com/in/naor-barazani/">LinkedIn</a>
-  </nav>
 </header>
 <main>
-  <h2 id="heading">My Projects</h2>
-  <div id="projects"></div>
+  <h1 data-text="projects">Projects</h1>
+  <div id="content"></div>
 </main>
-<script src="/projects.js"></script>
+<script src="/data.js"></script>
 <script src="/app.js"></script>
 </body>
 </html>

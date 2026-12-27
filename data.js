@@ -1,0 +1,73 @@
+// The text of the site. To add a project, copy one line inside the right section and change it.
+// login: true shows a note that the site needs an account.
+const PROJECTS = [
+  {
+    title: { en: 'Personal', he: 'אישי' },
+    items: [
+      { name: 'Online CV', url: '/online-cv/',
+        en: 'My CV and cover letter as a website, in Hebrew and English.',
+        he: 'קורות החיים והמכתב המקדים שלי כאתר, בעברית ובאנגלית.' },
+    ],
+  },
+  {
+    title: { en: 'Education', he: 'לימודים' },
+    items: [
+      { name: 'AI Operations', url: '/ai_operations/',
+        en: 'Calculators for investment operations: reconciliations, returns, asset classification, bonds and taxes. Every answer comes with an explanation.',
+        he: 'מחשבוני תפעול השקעות: התאמות, תשואות, סיווג נכסים, אג"ח ומיסים, עם הסבר לכל תשובה.' },
+      { name: 'Math Ninja', url: '/mathninja/',
+        en: 'An interactive app for practicing the multiplication table.',
+        he: 'אפליקציה אינטראקטיבית לתרגול לוח הכפל.' },
+      { name: 'Learn C', url: '/learn_c/',
+        en: 'Exercises in the C language, chapter by chapter, with answers.',
+        he: 'תרגילים בשפת C לפי פרקים, עם תשובות.' },
+    ],
+  },
+  {
+    title: { en: 'Fitness', he: 'כושר' },
+    items: [
+      { name: 'WeighTrack', url: '/weightrack/',
+        en: 'A simple personal weight tracker.',
+        he: 'מעקב פשוט אחר המשקל האישי.' },
+    ],
+  },
+  {
+    title: { en: 'Investments', he: 'השקעות' },
+    items: [
+      { name: 'DividenDream', url: 'https://dividendream.com',
+        en: 'The home of my dividend investing course, with articles and a portfolio.',
+        he: 'אתר הבית של קורס הדיבידנדים שלי, עם מאמרים ותיק השקעות.' },
+      { name: 'MomentuMatrix', url: '/momentumatrix/',
+        en: 'An algorithmic trading bot connected to Interactive Brokers, with its results compared to the market.',
+        he: 'רובוט מסחר אלגוריתמי שמחובר ל-Interactive Brokers, עם השוואת התוצאות לשוק.' },
+      { name: 'Proofit', url: '/proofit/', login: true,
+        en: 'Swing trading research: a daily market scan, a stock screener, watchlists and trade plans.',
+        he: 'מחקר למסחר סווינג: סריקת שוק יומית, סינון מניות, רשימות מעקב ותוכניות מסחר.' },
+      { name: 'Analystick', url: '/analystick/', login: true,
+        en: 'Type a stock symbol and get a full analysis, with a lesson behind every section.',
+        he: 'מקלידים סימול של מניה ומקבלים ניתוח מלא, עם שיעור שמסביר כל חלק.' },
+      { name: 'Nalpha', url: '/nalpha/', login: true,
+        en: 'A desk for options trading, next to an automated system that trades with virtual money.',
+        he: 'סביבת עבודה למסחר באופציות, לצד מערכת אוטומטית שסוחרת בכסף וירטואלי.' },
+    ],
+  },
+  {
+    title: { en: 'Tools', he: 'כלים' },
+    items: [
+      { name: 'Calculators', url: '/investment-calculators/',
+        en: 'Quick portfolio calculations: value, yield, and how money is split between channels.',
+        he: 'חישובים מהירים לתיק השקעות: שווי, תשואה וחלוקת הכסף בין אפיקים.' },
+    ],
+  },
+];
+
+const COURSES = [
+  {
+    items: [
+      { name: 'Dividend Stocks Investing: Generate Monthly Passive Income',
+        url: 'https://www.udemy.com/course/passive_income/?referralCode=DCB61C494E0730210CDB',
+        en: 'A Udemy course in English on building a portfolio of dividend stocks: choosing stocks, managing the portfolio and spreading the risk.',
+        he: 'קורס ב-Udemy, באנגלית, על בניית תיק של מניות דיבידנד: בחירת מניות, ניהול התיק ופיזור הסיכון.' },
+    ],
+  },
+];
