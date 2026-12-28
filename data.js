@@ -25,6 +25,9 @@ const PROJECTS = [
       { name: 'Virtualyst', url: '/virtualyst/', login: true,
         en: 'A virtual portfolio for each trading strategy, with long stocks, short stocks and options.',
         he: 'תיק וירטואלי לכל אסטרטגיית מסחר, עם מניות בלונג, מניות בשורט ואופציות.' },
+      { name: 'QQQ Daily', url: '/qqq/',
+        en: 'An automatic technical analysis of QQQ after every trading day: monthly, weekly, daily and hourly charts, with signals.',
+        he: 'ניתוח טכני אוטומטי של QQQ אחרי כל יום מסחר: גרף חודשי, שבועי, יומי ושעתי, עם איתותים.' },
     ],
   },
   {
