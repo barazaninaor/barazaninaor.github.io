@@ -26,8 +26,8 @@ const PROJECTS = [
         en: 'A virtual portfolio for each trading strategy, with long stocks, short stocks and options.',
         he: 'תיק וירטואלי לכל אסטרטגיית מסחר, עם מניות בלונג, מניות בשורט ואופציות.' },
       { name: 'QQQ Daily', url: '/qqq/',
-        en: 'An automatic technical analysis of QQQ after every trading day: monthly, weekly, daily and hourly charts, with signals.',
-        he: 'ניתוח טכני אוטומטי של QQQ אחרי כל יום מסחר: גרף חודשי, שבועי, יומי ושעתי, עם איתותים.' },
+        en: 'An automatic journal with a short technical summary of QQQ after every trading day, with daily, weekly and monthly charts.',
+        he: 'יומן אוטומטי עם סיכום טכני קצר של QQQ אחרי כל יום מסחר, עם גרף יומי, שבועי וחודשי.' },
     ],
   },
   {
