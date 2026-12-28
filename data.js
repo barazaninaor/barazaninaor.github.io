@@ -19,6 +19,9 @@ const PROJECTS = [
       { name: 'Nalpha', url: '/nalpha/', login: true,
         en: 'A desk for options trading, next to an automated system that trades with virtual money.',
         he: 'סביבת עבודה למסחר באופציות, לצד מערכת אוטומטית שסוחרת בכסף וירטואלי.' },
+      { name: 'Virtualyst', url: '/virtualyst/', login: true,
+        en: 'A virtual portfolio for each trading strategy, with long stocks, short stocks and options.',
+        he: 'תיק וירטואלי לכל אסטרטגיית מסחר, עם מניות בלונג, מניות בשורט ואופציות.' },
     ],
   },
   {
