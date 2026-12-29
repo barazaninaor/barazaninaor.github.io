@@ -61,6 +61,9 @@ const PROJECTS = [
       { name: 'Report Export', url: '/report-export/',
         en: 'Exports Power BI reports for many months at once and saves them to a folder.',
         he: 'ייצוא דוחות מ-Power BI לכמה חודשים בבת אחת ושמירתם לתיקייה.' },
+      { name: 'Bulk Portfolio', url: '/portfolio-updater/', login: true,
+        en: 'Creates many investment portfolios at once from a table, with a Chrome extension that fills in the forms.',
+        he: 'יצירת תיקי השקעות רבים בבת אחת מתוך טבלה, בעזרת תוסף כרום שממלא את הטפסים.' },
     ],
   },
   {
