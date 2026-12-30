@@ -83,6 +83,10 @@ const COURSES = [
         url: 'https://www.udemy.com/course/passive_income/?referralCode=DCB61C494E0730210CDB',
         en: 'A Udemy course in English on building a portfolio of dividend stocks: choosing stocks, managing the portfolio and spreading the risk.',
         he: 'קורס ב-Udemy, באנגלית, על בניית תיק של מניות דיבידנד: בחירת מניות, ניהול התיק ופיזור הסיכון.' },
+      { name: 'Stock Fundamental Analysis: Avoid Bad Stocks Before You Buy',
+        url: 'https://www.udemy.com/course/stock-fundamental-analysis-avoid-bad-stocks/?referralCode=9D4B4F5F676EC1FC2E6D',
+        en: 'A Udemy course in English on finding warning signs in financial statements before buying a stock: 8 simple checks, with real cases like Enron and Cisco.',
+        he: 'קורס ב-Udemy, באנגלית, על זיהוי סימני אזהרה בדוחות הכספיים לפני שקונים מניה: 8 בדיקות פשוטות, עם מקרים אמיתיים כמו Enron ו-Cisco.' },
     ],
   },
 ];
